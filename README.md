@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/dagedao/hairball-forwarding-address/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 [![reward](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/dagedao/hairball-forwarding-address/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 
-One line, at most 25 words: a house cat formally resigns from living with its human — nine years of unpaid 6 a.m. wake-up calls, and a hairball on the pillow as the forwarding address.
+A house cat's formal resignation, in a single line of 25 words: nine years of unpaid dawn wake-up calls, settled with a hairball left as the forwarding address.
 
-![entry](screenshots/entry.png)
+![The resignation letter, framed](screenshots/entry.png)
 
 ## Run it
 
@@ -14,7 +14,7 @@ One line, at most 25 words: a house cat formally resigns from living with its hu
 node main.ts
 ```
 
-Writes the one line to `/output/entry.txt` and exits.
+The program writes the letter to `/output/entry.txt`, prints it, and exits.
 
 ---
 
